@@ -1,0 +1,59 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Atelier Moreau SARL",
+  "tax_id": "FR00111222333",
+  "email": "compta@ateliermoreau.example",
+  "bank_account": "FR00 1111 2222 3333 4444 5555 666"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "F2026-318",
+ "invoice_date": "2026-11-21",
+ "due_date": "2026-12-21",
+ "po_number": "",
+ "currency": "EUR",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Assiettes en grès 27 cm",
+   "sku": "",
+   "quantity": "80",
+   "unit": "pièce",
+   "unit_price": "14.50",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "1160.00"
+  },
+  {
+   "description": "Bols en grès",
+   "sku": "",
+   "quantity": "40",
+   "unit": "pièce",
+   "unit_price": "9.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "360.00"
+  }
+ ],
+ "subtotal": "1520.00",
+ "discount": "5%",
+ "charges": [
+  {
+   "label": "Livraison",
+   "amount": "45.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "TVA",
+   "rate": "20",
+   "taxable": "",
+   "amount": "297.80"
+  }
+ ],
+ "total": "1786.80",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

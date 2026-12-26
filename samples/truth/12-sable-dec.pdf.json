@@ -1,0 +1,41 @@
+{
+ "about": "Same amount as last month, and that is fine",
+ "expect": [],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Sable Cloud Software, Inc.",
+   "tax_id": "",
+   "email": "billing@sablecloud.example",
+   "bank_account": ""
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "SC-779316",
+  "invoice_date": "2026-12-15",
+  "due_date": "2026-12-15",
+  "po_number": "",
+  "currency": "USD",
+  "prices_include_tax": false,
+  "subtotal": "114.00",
+  "discount": "",
+  "total": "114.00",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Team plan, 6 users",
+    "sku": "",
+    "quantity": "6",
+    "unit": "",
+    "unit_price": "19.00",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "114.00"
+   }
+  ],
+  "taxes": [],
+  "charges": []
+ }
+}

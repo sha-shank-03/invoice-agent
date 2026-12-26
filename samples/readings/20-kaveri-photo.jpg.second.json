@@ -1,0 +1,54 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Kaveri Spices Pvt Ltd",
+  "tax_id": "29AAAAA0000A1Z5",
+  "email": "sales@kaverispices.example",
+  "bank_account": "000111222333"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "KS/26-27/0466",
+ "invoice_date": "2026-12-14",
+ "due_date": "2027-01-13",
+ "po_number": "",
+ "currency": "INR",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Black pepper",
+   "sku": "",
+   "quantity": "25",
+   "unit": "kg",
+   "unit_price": "650.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "16250.00"
+  },
+  {
+   "description": "Turmeric powder",
+   "sku": "",
+   "quantity": "30",
+   "unit": "kg",
+   "unit_price": "210.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "6300.00"
+  }
+ ],
+ "subtotal": "22550.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [
+  {
+   "label": "IGST",
+   "rate": "5",
+   "taxable": "22550.00",
+   "amount": "1127.50"
+  }
+ ],
+ "total": "23677.50",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

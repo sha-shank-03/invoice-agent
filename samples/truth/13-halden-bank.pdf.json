@@ -1,0 +1,50 @@
+{
+ "about": "New bank account",
+ "expect": [
+  "bank_changed"
+ ],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Halden Packaging GmbH",
+   "tax_id": "DE000111222",
+   "email": "rechnung@halden.example",
+   "bank_account": "LT00 9999 8888 7777 6666"
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "RE-26-1188",
+  "invoice_date": "2026-12-07",
+  "due_date": "2027-01-06",
+  "po_number": "",
+  "currency": "EUR",
+  "prices_include_tax": false,
+  "subtotal": "630.00",
+  "discount": "",
+  "total": "749.70",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Kraftkarton 30 × 20 cm",
+    "sku": "KK-3020",
+    "quantity": "1500",
+    "unit": "Stk",
+    "unit_price": "0.42",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "630.00"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "MwSt.",
+    "rate": "19",
+    "taxable": "",
+    "amount": "119.70"
+   }
+  ],
+  "charges": []
+ }
+}

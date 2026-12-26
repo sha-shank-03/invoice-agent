@@ -1,0 +1,44 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Haldan Packaging GmbH",
+  "tax_id": "",
+  "email": "rechnung@haldan-packaging.example",
+  "bank_account": "LT00 5555 4444 3333 2222"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "RE-26-1191",
+ "invoice_date": "2026-12-10",
+ "due_date": "2026-12-14",
+ "po_number": "",
+ "currency": "EUR",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Kraftkarton 40 × 30 cm",
+   "sku": "",
+   "quantity": "1200",
+   "unit": "Stk",
+   "unit_price": "0.55",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "660.00"
+  }
+ ],
+ "subtotal": "660.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [
+  {
+   "label": "MwSt.",
+   "rate": "19",
+   "taxable": "",
+   "amount": "125.40"
+  }
+ ],
+ "total": "785.40",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

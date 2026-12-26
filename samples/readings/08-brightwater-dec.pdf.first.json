@@ -1,0 +1,57 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Brightwater Produce Ltd",
+  "tax_id": "GB 000 1234 56",
+  "email": "accounts@brightwater.example",
+  "bank_account": "00-11-22 10203040"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "BW-2031",
+ "invoice_date": "2026-12-03",
+ "due_date": "2027-01-02",
+ "po_number": "",
+ "currency": "GBP",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Vine tomatoes",
+   "sku": "",
+   "quantity": "60",
+   "unit": "kg",
+   "unit_price": "2.95",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "177.00"
+  },
+  {
+   "description": "Baby spinach",
+   "sku": "",
+   "quantity": "15",
+   "unit": "kg",
+   "unit_price": "6.80",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "102.00"
+  },
+  {
+   "description": "Lemons",
+   "sku": "",
+   "quantity": "200",
+   "unit": "each",
+   "unit_price": "0.32",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "64.00"
+  }
+ ],
+ "subtotal": "343.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [],
+ "total": "343.00",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

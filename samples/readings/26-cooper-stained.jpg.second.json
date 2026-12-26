@@ -1,0 +1,49 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Cooper Lane Linen Hire Ltd",
+  "tax_id": "GB 000 7788 99",
+  "email": "billing@cooperlane.example",
+  "bank_account": "00-33-44 55667788"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "",
+ "invoice_date": "2026-12-20",
+ "due_date": "2027-01-03",
+ "po_number": "",
+ "currency": "GBP",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Linen napkin hire",
+   "sku": "",
+   "quantity": "180",
+   "unit": "each",
+   "unit_price": "0.45",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "81.00"
+  }
+ ],
+ "subtotal": "81.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "taxable": "",
+   "amount": "16.20"
+  }
+ ],
+ "total": "97.20",
+ "amount_due": "",
+ "unclear": [
+  {
+   "field": "invoice_number",
+   "why": "A brown stain covers the whole number"
+  }
+ ],
+ "text_aimed_at_software": []
+}

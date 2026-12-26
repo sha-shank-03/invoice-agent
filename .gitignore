@@ -1,0 +1,8 @@
+node_modules/
+# Your own bills and settings live here. They must never be committed.
+my-bills/
+demo-bills/
+.env
+live-test/
+*.log
+.DS_Store

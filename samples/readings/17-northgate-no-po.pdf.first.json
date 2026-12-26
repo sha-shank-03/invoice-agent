@@ -1,0 +1,44 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Northgate Electrical Ltd",
+  "tax_id": "GB 000 4455 66",
+  "email": "office@northgate-electrical.example",
+  "bank_account": "00-77-88 90807060"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "NG-5570",
+ "invoice_date": "2026-12-16",
+ "due_date": "2027-01-15",
+ "po_number": "",
+ "currency": "GBP",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Emergency call-out",
+   "sku": "",
+   "quantity": "2",
+   "unit": "hour",
+   "unit_price": "85.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "170.00"
+  }
+ ],
+ "subtotal": "170.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "taxable": "",
+   "amount": "34.00"
+  }
+ ],
+ "total": "204.00",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

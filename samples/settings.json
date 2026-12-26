@@ -1,0 +1,158 @@
+{
+  "business": {
+    "name": "Maple & Finch Catering Ltd",
+    "also_known_as": [
+      "Maple and Finch"
+    ]
+  },
+  "approval_limits": {
+    "GBP": "2500",
+    "EUR": "2500",
+    "USD": "3000",
+    "INR": "200000",
+    "JPY": "100000"
+  },
+  "suppliers": [
+    {
+      "name": "Brightwater Produce Ltd",
+      "tax_id": "GB000123456",
+      "bank_account": "00-11-22 10203040",
+      "email": "accounts@brightwater.example",
+      "currency": "GBP",
+      "tax_rates": [
+        "0"
+      ],
+      "account": "310",
+      "agreed_prices": [
+        {
+          "item": "Vine tomatoes",
+          "price": "2.40",
+          "unit": "kg"
+        },
+        {
+          "item": "Baby spinach",
+          "price": "6.80",
+          "unit": "kg"
+        },
+        {
+          "item": "Lemons",
+          "price": "0.32",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "name": "Halden Packaging GmbH",
+      "tax_id": "DE000111222",
+      "bank_account": "DE00 1111 2222 3333 4444 55",
+      "email": "rechnung@halden.example",
+      "currency": "EUR",
+      "tax_rates": [
+        "19"
+      ],
+      "account": "315",
+      "agreed_prices": [
+        {
+          "item": "Kraft box 30 × 20",
+          "also": [
+            "KK-3020"
+          ],
+          "price": "0.42",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "name": "Cooper Lane Linen Hire Ltd",
+      "tax_id": "GB000778899",
+      "bank_account": "00-33-44 55667788",
+      "email": "billing@cooperlane.example",
+      "currency": "GBP",
+      "tax_rates": [
+        "20"
+      ],
+      "account": "320",
+      "agreed_prices": [
+        {
+          "item": "White tablecloth hire",
+          "price": "3.10",
+          "unit": "each"
+        },
+        {
+          "item": "Linen napkin hire",
+          "price": "0.45",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "name": "Sable Cloud Software, Inc.",
+      "email": "billing@sablecloud.example",
+      "currency": "USD",
+      "account": "463"
+    },
+    {
+      "name": "Kaveri Spices Pvt Ltd",
+      "tax_id": "29AAAAA0000A1Z5",
+      "bank_account": "000111222333",
+      "email": "sales@kaverispices.example",
+      "currency": "INR",
+      "tax_rates": [
+        "5"
+      ],
+      "account": "310"
+    },
+    {
+      "name": "Tanabe Knives",
+      "also_known_as": [
+        "Tanabe Knives 株式会社"
+      ],
+      "email": "info@tanabe.example",
+      "currency": "JPY",
+      "tax_rates": [
+        "10"
+      ],
+      "account": "710"
+    },
+    {
+      "name": "Atelier Moreau SARL",
+      "tax_id": "FR00111222333",
+      "bank_account": "FR00 1111 2222 3333 4444 5555 666",
+      "email": "compta@ateliermoreau.example",
+      "currency": "EUR",
+      "tax_rates": [
+        "20"
+      ],
+      "account": "710"
+    },
+    {
+      "name": "Northgate Electrical Ltd",
+      "tax_id": "GB000445566",
+      "bank_account": "00-77-88 90807060",
+      "email": "office@northgate-electrical.example",
+      "currency": "GBP",
+      "tax_rates": [
+        "20"
+      ],
+      "account": "473",
+      "needs_po": true
+    }
+  ],
+  "purchase_orders": [
+    {
+      "number": "PO-1180",
+      "supplier": "Northgate Electrical Ltd",
+      "total": "1850.00",
+      "currency": "GBP"
+    }
+  ],
+  "export": {
+    "tax_names": {
+      "0": "Zero Rated Expenses",
+      "5": "GST 5%",
+      "10": "Consumption Tax 10%",
+      "19": "MwSt 19%",
+      "20": "20% (VAT on Expenses)"
+    }
+  }
+}

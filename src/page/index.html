@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bills to review</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="headline">
+    <h1 id="headline">Loading bills</h1>
+    <p id="risk"></p>
+  </div>
+  <div class="tools">
+    <label class="who">Your name <input id="person" autocomplete="name" maxlength="80"></label>
+    <button id="approve-clean" class="yes" hidden></button>
+    <div class="export"><select id="format" aria-label="Accounting software"><option value="xero">Xero</option><option value="quickbooks">QuickBooks Online</option><option value="csv">Plain CSV</option></select><button id="export">Export approved</button></div>
+  </div>
+</header>
+<p id="message" class="message" role="status" hidden></p>
+<main id="desk" class="desk">
+  <nav id="list" class="list" aria-label="Bills"></nav>
+  <section id="paper" class="paper" aria-label="The bill"></section>
+  <section id="review" class="review" aria-label="Checks and decision"></section>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+ "document_type": "statement",
+ "invoices_in_file": 0,
+ "supplier": {
+  "name": "Atelier Moreau SARL",
+  "tax_id": "FR00111222333",
+  "email": "compta@ateliermoreau.example",
+  "bank_account": "FR00 1111 2222 3333 4444 5555 666"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "",
+ "invoice_date": "2026-12-15",
+ "due_date": "",
+ "po_number": "",
+ "currency": "EUR",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Facture F2026-318",
+   "sku": "",
+   "quantity": "",
+   "unit": "",
+   "unit_price": "",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "1786.80"
+  },
+  {
+   "description": "Facture F2026-355",
+   "sku": "",
+   "quantity": "",
+   "unit": "",
+   "unit_price": "",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "775.20"
+  }
+ ],
+ "subtotal": "",
+ "discount": "",
+ "charges": [],
+ "taxes": [],
+ "total": "2562.00",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

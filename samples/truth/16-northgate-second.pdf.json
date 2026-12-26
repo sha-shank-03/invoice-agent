@@ -1,0 +1,60 @@
+{
+ "about": "Second bill goes over the purchase order",
+ "expect": [
+  "over_order"
+ ],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Northgate Electrical Ltd",
+   "tax_id": "GB 000 4455 66",
+   "email": "office@northgate-electrical.example",
+   "bank_account": "00-77-88 90807060"
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "NG-5561",
+  "invoice_date": "2026-12-11",
+  "due_date": "2027-01-10",
+  "po_number": "PO-1180",
+  "currency": "GBP",
+  "prices_include_tax": false,
+  "subtotal": "930.00",
+  "discount": "",
+  "total": "1116.00",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Kitchen rewiring, stage two",
+    "sku": "",
+    "quantity": "1",
+    "unit": "",
+    "unit_price": "750.00",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "750.00"
+   },
+   {
+    "description": "Extra sockets",
+    "sku": "",
+    "quantity": "4",
+    "unit": "each",
+    "unit_price": "45.00",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "180.00"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "VAT",
+    "rate": "20",
+    "taxable": "",
+    "amount": "186.00"
+   }
+  ],
+  "charges": []
+ }
+}

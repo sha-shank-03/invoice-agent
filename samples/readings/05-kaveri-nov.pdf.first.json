@@ -1,0 +1,54 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Kaveri Spices Pvt Ltd",
+  "tax_id": "29AAAAA0000A1Z5",
+  "email": "sales@kaverispices.example",
+  "bank_account": "000111222333"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "KS/26-27/0412",
+ "invoice_date": "2026-11-18",
+ "due_date": "2026-12-18",
+ "po_number": "",
+ "currency": "INR",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Green cardamom 8 mm",
+   "sku": "",
+   "quantity": "35",
+   "unit": "kg",
+   "unit_price": "2800.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "98000.00"
+  },
+  {
+   "description": "Black pepper",
+   "sku": "",
+   "quantity": "40",
+   "unit": "kg",
+   "unit_price": "650.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "26000.00"
+  }
+ ],
+ "subtotal": "124000.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [
+  {
+   "label": "IGST",
+   "rate": "5",
+   "taxable": "",
+   "amount": "6200.00"
+  }
+ ],
+ "total": "130200.00",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}

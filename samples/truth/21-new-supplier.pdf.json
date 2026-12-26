@@ -1,0 +1,43 @@
+{
+ "about": "Someone you have never bought from",
+ "expect": [
+  "new_supplier"
+ ],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Global Trade Directory LLC",
+   "tax_id": "",
+   "email": "invoices@globaltradedirectory.example",
+   "bank_account": ""
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "10077",
+  "invoice_date": "2026-12-08",
+  "due_date": "2027-01-07",
+  "po_number": "",
+  "currency": "USD",
+  "prices_include_tax": false,
+  "subtotal": "389.00",
+  "discount": "",
+  "total": "389.00",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Directory listing, annual",
+    "sku": "",
+    "quantity": "1",
+    "unit": "",
+    "unit_price": "389.00",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "389.00"
+   }
+  ],
+  "taxes": [],
+  "charges": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "about": "Japanese bill in yen, prices include tax",
+ "expect": [],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Tanabe Knives 株式会社",
+   "tax_id": "T0001112223334",
+   "email": "info@tanabe.example",
+   "bank_account": ""
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "TK-0398",
+  "invoice_date": "2026-11-20",
+  "due_date": "2026-12-31",
+  "po_number": "",
+  "currency": "JPY",
+  "prices_include_tax": true,
+  "subtotal": "",
+  "discount": "",
+  "total": "45100",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Gyuto 210 mm 牛刀",
+    "sku": "",
+    "quantity": "2",
+    "unit": "",
+    "unit_price": "19800",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "39600"
+   },
+   {
+    "description": "Sharpening stone 砥石 #1000",
+    "sku": "",
+    "quantity": "1",
+    "unit": "",
+    "unit_price": "5500",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "5500"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "消費税 (included)",
+    "rate": "10",
+    "taxable": "",
+    "amount": "4100"
+   }
+  ],
+  "charges": []
+ }
+}

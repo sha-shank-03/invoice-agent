@@ -1,0 +1,48 @@
+{
+ "about": "First bill against a purchase order",
+ "expect": [],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Northgate Electrical Ltd",
+   "tax_id": "GB 000 4455 66",
+   "email": "office@northgate-electrical.example",
+   "bank_account": "00-77-88 90807060"
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "NG-5520",
+  "invoice_date": "2026-11-25",
+  "due_date": "2026-12-25",
+  "po_number": "PO-1180",
+  "currency": "GBP",
+  "prices_include_tax": false,
+  "subtotal": "1100.00",
+  "discount": "",
+  "total": "1320.00",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Kitchen rewiring, stage one",
+    "sku": "",
+    "quantity": "1",
+    "unit": "",
+    "unit_price": "1100.00",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "1100.00"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "VAT",
+    "rate": "20",
+    "taxable": "",
+    "amount": "220.00"
+   }
+  ],
+  "charges": []
+ }
+}

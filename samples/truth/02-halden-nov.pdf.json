@@ -1,0 +1,58 @@
+{
+ "about": "German bill, written 1.240,50",
+ "expect": [],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Halden Packaging GmbH",
+   "tax_id": "DE000111222",
+   "email": "rechnung@halden.example",
+   "bank_account": "DE00 1111 2222 3333 4444 55"
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "RE-26-1107",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-12-09",
+  "po_number": "",
+  "currency": "EUR",
+  "prices_include_tax": false,
+  "subtotal": "1240.50",
+  "discount": "",
+  "total": "1476.20",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "Kraftkarton 30 × 20 cm",
+    "sku": "KK-3020",
+    "quantity": "2500",
+    "unit": "Stk",
+    "unit_price": "0.42",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "1050.00"
+   },
+   {
+    "description": "Papierband, Rolle",
+    "sku": "PB-50",
+    "quantity": "50",
+    "unit": "Stk",
+    "unit_price": "3.81",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "190.50"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "MwSt.",
+    "rate": "19",
+    "taxable": "",
+    "amount": "235.70"
+   }
+  ],
+  "charges": []
+ }
+}

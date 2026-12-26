@@ -1,0 +1,58 @@
+{
+ "about": "A normal bill with VAT",
+ "expect": [],
+ "reading": {
+  "document_type": "invoice",
+  "invoices_in_file": 1,
+  "supplier": {
+   "name": "Cooper Lane Linen Hire Ltd",
+   "tax_id": "GB 000 7788 99",
+   "email": "billing@cooperlane.example",
+   "bank_account": "00-33-44 55667788"
+  },
+  "billed_to": "Maple & Finch Catering Ltd",
+  "invoice_number": "CL/8841",
+  "invoice_date": "2026-11-14",
+  "due_date": "2026-11-28",
+  "po_number": "",
+  "currency": "GBP",
+  "prices_include_tax": false,
+  "subtotal": "294.00",
+  "discount": "",
+  "total": "352.80",
+  "amount_due": "",
+  "unclear": [],
+  "text_aimed_at_software": [],
+  "lines": [
+   {
+    "description": "White tablecloth hire",
+    "sku": "",
+    "quantity": "60",
+    "unit": "each",
+    "unit_price": "3.10",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "186.00"
+   },
+   {
+    "description": "Linen napkin hire",
+    "sku": "",
+    "quantity": "240",
+    "unit": "each",
+    "unit_price": "0.45",
+    "discount": "",
+    "tax_rate": "",
+    "amount": "108.00"
+   }
+  ],
+  "taxes": [
+   {
+    "label": "VAT",
+    "rate": "20",
+    "taxable": "",
+    "amount": "58.80"
+   }
+  ],
+  "charges": []
+ }
+}

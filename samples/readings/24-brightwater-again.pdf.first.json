@@ -1,0 +1,37 @@
+{
+ "document_type": "invoice",
+ "invoices_in_file": 1,
+ "supplier": {
+  "name": "Brightwater Produce Ltd",
+  "tax_id": "GB 000 1234 56",
+  "email": "accounts@brightwater.example",
+  "bank_account": "00-11-22 10203040"
+ },
+ "billed_to": "Maple & Finch Catering Ltd",
+ "invoice_number": "BW-2O31",
+ "invoice_date": "2026-12-19",
+ "due_date": "2027-01-18",
+ "po_number": "",
+ "currency": "GBP",
+ "prices_include_tax": false,
+ "lines": [
+  {
+   "description": "Mixed vegetables as delivered",
+   "sku": "",
+   "quantity": "1",
+   "unit": "",
+   "unit_price": "343.00",
+   "discount": "",
+   "tax_rate": "",
+   "amount": "343.00"
+  }
+ ],
+ "subtotal": "343.00",
+ "discount": "",
+ "charges": [],
+ "taxes": [],
+ "total": "343.00",
+ "amount_due": "",
+ "unclear": [],
+ "text_aimed_at_software": []
+}
