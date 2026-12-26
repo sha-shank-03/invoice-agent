@@ -2,7 +2,7 @@
 
 Put your supplier bills in a folder and ask Claude to check them. It reads each one, finds the overcharges, repeats and scams, writes to the supplier for you, and waits for your yes.
 
-![The review page: the list of bills, the bill itself, and what was found](docs/review-page.png)
+![The start page after breaking the seal: a magnifying glass over a bill number, circled in red, with "You already have this bill" beside it](docs/overview.png)
 
 - **Reads PDFs, scans and phone photos,** in different currencies.
 - **Asks instead of guessing.** Claude is told to leave a smudged or missing value empty, and you are asked for it.
@@ -50,6 +50,10 @@ Either way, finish on the review page:
 ```bash
 npm run bills -- review
 ```
+
+The page opens with your most serious bill in a sealed envelope. Break the seal to see what is wrong with it, or go straight to the list:
+
+![The review page: the list of bills, the bill itself, and what was found](docs/review-page.png)
 
 `npm run bills -- help` lists every command.
 
@@ -124,5 +128,7 @@ npm run check
 This runs the type check, the tests and the evaluation. The reading rules are in `src/instructions.ts`, the checks in `src/checks.ts`, and the only code that changes a record is `src/desk.ts`. `npm run eval:live` reads the sample bills through the Claude API with your own account and scores the result. `node scripts/make-samples.ts` prints the sample bills again (needs Playwright).
 
 Some ideas on how to structure skills and evaluations came from [ECC](https://github.com/affaan-m/ecc) by Affaan Mustafa. No code was copied.
+
+The start page is drawn with [three.js](https://threejs.org) (MIT licence, a copy is in `src/page/vendor`). The fonts are Crimson Pro and Nothing You Could Do (SIL Open Font License, in `src/page/fonts`).
 
 MIT licence. All suppliers, bills and bank details in the samples are made up.

@@ -3,37 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fbfbfe" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#08071a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0d0a08">
 <title>Bills to review</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232f27ce'/%3E%3Cpath d='M9 6h10l5 5v15H9z' fill='%23fff'/%3E%3Cpath d='M12.5 17.5l3 3 5-6' fill='none' stroke='%232f27ce' stroke-width='2.6'/%3E%3C/svg%3E">
-<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1.5c4 0 5.500 1.800 8.500 3.500s4.500 4 5 7.500.5 7-1.500 10.500-5.500 6-10 6.500-8.500-.5-11.500-3.500S1.800 19 2 15s1.500-7 5-9.500S12 1.500 16 1.500z' fill='%23116b48'/%3E%3Cpath d='M9.500 16.500l4.500 4.500 8.500-9.500' fill='none' stroke='%23f7ead6' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/CrimsonPro-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/home.css">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<a class="skip" href="#review">Skip to the open bill</a>
+<a id="skip" class="skip" href="#home">Skip to the overview</a>
 <header class="top">
   <button id="back" class="back">Back to all bills</button>
-  <div class="headline">
-    <h1><span id="number"></span><span id="headline">Loading bills…</span></h1>
-    <p id="risk"></p>
-  </div>
+  <div class="name">Invoice Agent</div>
+  <nav class="views" aria-label="Screens"><a href="#home">Overview</a><a href="#desk">Review</a></nav>
   <div class="tools">
     <label class="who">Your name <input id="person" name="name" autocomplete="name" maxlength="80"></label>
-    <button id="approve-clean" class="yes" hidden></button>
     <div class="export"><select id="format" name="format" aria-label="Accounting software"><option value="xero">Xero</option><option value="quickbooks">QuickBooks Online</option><option value="csv">Plain CSV</option></select><button id="export">Export approved</button></div>
   </div>
-  <div id="states" class="states" role="group" aria-label="Show only the bills in one state"></div>
 </header>
-<main id="desk" class="desk">
-  <nav class="list" id="list" aria-label="Bills">
-    <div class="find"><input id="find" type="search" name="find" autocomplete="off" spellcheck="false" aria-label="Find a bill" placeholder="Find a supplier or number…"></div>
-    <div id="items"></div>
-    <p class="keys"><kbd>J</kbd> next bill, <kbd>K</kbd> the one before</p>
-  </nav>
-  <section id="paper" class="paper" aria-label="The bill"></section>
-  <section id="review" class="review" aria-label="Checks and decision" tabindex="-1"></section>
+<main>
+  <div id="home" class="home" tabindex="-1">
+    <section id="sealed" class="sealed" aria-labelledby="title">
+      <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+      <canvas id="flat" class="flat" aria-hidden="true" hidden></canvas>
+      <svg class="letter" viewBox="0 0 560 340" aria-hidden="true"><defs><radialGradient id="wax-light" cx=".34" cy=".26" r=".85"><stop offset="0" stop-color="#2f9a70"/><stop offset=".4" stop-color="#0f6242"/><stop offset="1" stop-color="#06301f"/></radialGradient><g id="wax"><path d="M111.1 57.5Q111.9 60.0 112.4 62.6Q112.9 65.2 112.8 67.8Q112.7 70.5 111.9 73.0Q111.2 75.5 109.8 77.8Q108.4 80.1 106.7 82.0Q104.9 84.0 103.1 85.8Q101.2 87.5 99.4 89.2Q97.6 90.9 96.0 92.6Q94.3 94.3 92.6 96.0Q90.9 97.7 89.1 99.3Q87.3 100.9 85.3 102.3Q83.3 103.6 81.1 104.5Q78.8 105.4 76.4 105.9Q74.1 106.4 71.7 106.6Q69.3 106.7 67.0 106.8Q64.6 106.9 62.3 107.1Q60.0 107.3 57.6 107.6Q55.3 108.0 52.8 108.4Q50.3 108.8 47.7 109.0Q45.1 109.2 42.5 108.9Q39.8 108.7 37.4 107.8Q34.9 106.9 32.8 105.5Q30.6 104.0 28.8 102.1Q27.0 100.3 25.4 98.2Q23.8 96.2 22.4 94.1Q21.0 92.0 19.6 90.0Q18.2 88.0 16.8 85.9Q15.4 83.8 14.1 81.7Q12.9 79.5 12.0 77.2Q11.1 74.8 10.8 72.3Q10.4 69.9 10.6 67.4Q10.7 64.9 11.3 62.4Q11.9 60.0 12.6 57.7Q13.3 55.4 14.0 53.2Q14.6 51.0 15.0 48.7Q15.5 46.5 15.8 44.1Q16.0 41.8 16.4 39.3Q16.8 36.9 17.4 34.4Q18.1 32.0 19.2 29.7Q20.3 27.4 21.9 25.5Q23.6 23.6 25.5 22.0Q27.5 20.4 29.6 19.1Q31.8 17.8 34.0 16.6Q36.2 15.4 38.4 14.2Q40.5 13.0 42.8 11.9Q45.0 10.7 47.4 9.7Q49.8 8.7 52.3 8.0Q54.8 7.4 57.4 7.3Q60.0 7.3 62.5 7.9Q65.1 8.5 67.4 9.6Q69.8 10.7 72.0 12.1Q74.1 13.5 76.1 14.9Q78.1 16.3 80.1 17.5Q82.1 18.7 84.1 19.8Q86.2 20.9 88.3 21.9Q90.4 23.0 92.5 24.2Q94.6 25.4 96.4 27.0Q98.3 28.6 99.8 30.5Q101.3 32.4 102.4 34.6Q103.6 36.7 104.4 39.0Q105.3 41.2 106.1 43.5Q106.8 45.8 107.7 48.1Q108.5 50.4 109.4 52.7Q110.3 55.0 111.1 57.5Z" fill="url(#wax-light)"/><circle cx="60" cy="60" r="36" fill="none" stroke="#05281a" stroke-width="3.5"/><circle cx="60" cy="61.2" r="36" fill="none" stroke="#3cab7f" stroke-width="1.2" opacity=".7"/><path d="M43 61l12 12 23-26" fill="none" stroke="#05281a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 59.500l12 12 23-26" fill="none" stroke="#2c9a6e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g></defs><path d="M0 0h560v340H0z" fill="#dccaa3"/><path d="M0 0l262 176L0 340zM560 0L298 176l262 164z" fill="#e9dab8"/><path d="M0 340l250-168q30-18 60 0l250 168z" fill="#f1e4c8"/><path d="M0 0h560L306 196q-26 18-52 0z" fill="#c2ab7d" opacity=".55" transform="translate(0 5)"/><path d="M0 0h560L306 192q-26 18-52 0z" fill="#f6eacf"/><use href="#wax" transform="translate(214 118) scale(1.1)"/></svg>
+      <div id="cover" class="cover">
+        <h1 id="title">Loading bills…</h1>
+        <p id="risk"></p>
+        <div class="starts"><button id="break" type="button" class="act" hidden>Break the seal</button><a id="start" class="act" href="#desk" hidden>Go to your bills</a></div>
+        <button id="more" type="button" class="more" hidden>What came up</button>
+      </div>
+      <div id="case" class="case" inert>
+        <p id="whose" class="whose"></p>
+        <h2 id="heading" tabindex="-1"></h2>
+        <p id="hint" class="hint" aria-live="polite"></p>
+        <ol id="clues" class="clues"></ol>
+        <div class="starts"><button id="open-bill" type="button" class="act">Open this bill</button></div>
+      </div>
+      <button id="pause" type="button" class="pause" hidden></button>
+    </section>
+    <section id="reasons" class="reasons" aria-labelledby="reasons-title" hidden><h2 id="reasons-title">What came up</h2><p>Choose one to see only the bills it’s about.</p><div id="tiles" class="tiles"></div><button id="all-reasons" type="button" class="act" hidden></button></section>
+    <section class="last" aria-labelledby="last-title"><svg class="wax" viewBox="0 0 120 120" aria-hidden="true"><use href="#wax"/></svg><h2 id="last-title">You have the last word</h2><p>Invoice Agent can’t approve, pay or send anything. You approve each bill, then export it to your accounts.</p><a class="act" href="#desk">Go to your bills</a></section>
+  </div>
+  <div id="workspace" hidden>
+    <div class="shown"><h1 id="left"></h1><div id="states" class="states" role="group" aria-label="Which bills the list shows"></div><button id="approve-clean" type="button" class="yes" hidden></button></div>
+    <div id="desk" class="desk" tabindex="-1">
+      <nav class="list" id="list" aria-label="Bills" tabindex="-1">
+        <div class="find"><input id="find" type="search" name="find" autocomplete="off" spellcheck="false" aria-label="Find a bill" placeholder="Find a supplier or number…"><button id="reason" type="button" class="reason" hidden></button></div>
+        <div id="items"></div>
+        <p class="keys"><kbd>J</kbd> next bill, <kbd>K</kbd> the one before</p>
+      </nav>
+      <section id="paper" class="paper" aria-label="The bill"></section>
+      <section id="review" class="review" aria-label="Checks and decision" tabindex="-1"></section>
+    </div>
+  </div>
 </main>
 <div id="message" class="toast" role="status" hidden></div>
 <script type="module" src="/app.js"></script>

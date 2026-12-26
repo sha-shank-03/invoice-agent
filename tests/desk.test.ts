@@ -197,3 +197,12 @@ test("a supplier can be found by part of the name", async () => {
   assert.equal(desk.history("beans").length, 1);
   assert.equal(desk.history("nobody").length, 0);
 });
+
+test("the Overview only counts overcharges that still wait for a decision", async () => {
+  const desk = newDesk(), dear = { subtotal: "120.00", total: "144.00", lines: [{ description: "Coffee beans", quantity: "10", unit: "kg", unit_price: "12.00", amount: "120.00" }], taxes: [{ label: "VAT", rate: "20", amount: "24.00" }] };
+  const id = await add(desk, dear), found = desk.summary().possible_overcharges;
+  assert.equal(found.length, 1);
+  assert.deepEqual(desk.summary().waiting_overcharges, found);
+  approve(desk, id, "Agreed by phone");
+  assert.deepEqual([desk.summary().waiting_overcharges, desk.summary().possible_overcharges], [[], found]);
+});

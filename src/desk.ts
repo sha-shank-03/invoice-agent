@@ -218,10 +218,9 @@ export class Desk {
   }
 
   summary(bills = this.bills()) {
-    const open = bills.filter((b) => b.status !== "rejected");
-    const byCurrency = (pick: (b: Bill) => string) => {
+    const byCurrency = (some: Bill[], pick: (b: Bill) => string) => {
       const totals = new Map<string, bigint>();
-      for (const b of open) { const v = dec(pick(b) || "0") ?? 0n; if (v && b.reading.currency) totals.set(b.reading.currency, (totals.get(b.reading.currency) ?? 0n) + v); }
+      for (const b of some) { const v = dec(pick(b) || "0") ?? 0n; if (v && b.reading.currency) totals.set(b.reading.currency, (totals.get(b.reading.currency) ?? 0n) + v); }
       return [...totals].sort().map(([currency, amount]) => money(amount, currency));
     };
     const count = (status: Status) => bills.filter((b) => b.status === status).length;
@@ -229,7 +228,8 @@ export class Desk {
     return {
       bills: bills.length, needs_review: waiting.length, clean: waiting.filter(isClean).length,
       approved: count("approved"), rejected: count("rejected"), exported: count("exported"),
-      possible_overcharges: byCurrency((b) => b.at_risk),
+      possible_overcharges: byCurrency(bills.filter((b) => b.status !== "rejected"), (b) => b.at_risk),
+      waiting_overcharges: byCurrency(waiting, (b) => b.at_risk),
     };
   }
 

@@ -8,10 +8,13 @@ import { FORMATS, type Format } from "./export.ts";
 import { investigate, notSignedIn, signInHelp } from "./assistant.ts";
 
 const page = (name: string) => readFileSync(new URL(`./page/${name}`, import.meta.url));
-const JS = "text/javascript; charset=utf-8", CSS = "text/css; charset=utf-8", FONT = "font/woff2";
+const SCRIPTS = ["app", "kit", "home", "filter", "story", "clues", "scene/paper", "scene/stage", "scene/textures", "scene/desk", "scene/sealed", "vendor/three.module.min", "vendor/RoundedBoxGeometry", "vendor/RoomEnvironment"];
+const STYLES = ["theme", "home", "style"], FONTS = ["CrimsonPro-Regular", "CrimsonPro-Italic", "CrimsonPro-Bold", "NothingYouCouldDo-Regular"];
+const files = (names: string[], ending: string, type: string): [string, [string, string]][] => names.map((name) => [`/${name}${ending}`, [`${name}${ending}`, type]]);
+/** Everything the page may ask for, by name, so no other file can be reached. */
 const STATIC: Record<string, [string, string]> = {
-  "/": ["index.html", "text/html; charset=utf-8"], "/app.js": ["app.js", JS], "/kit.js": ["kit.js", JS], "/theme.css": ["theme.css", CSS], "/style.css": ["style.css", CSS],
-  "/fonts/inter-latin.woff2": ["fonts/inter-latin.woff2", FONT], "/fonts/inter-latin-ext.woff2": ["fonts/inter-latin-ext.woff2", FONT],
+  "/": ["index.html", "text/html; charset=utf-8"],
+  ...Object.fromEntries([...files(SCRIPTS, ".js", "text/javascript; charset=utf-8"), ...files(STYLES, ".css", "text/css; charset=utf-8"), ...files(FONTS.map((name) => `fonts/${name}`), ".ttf", "font/ttf")]),
 };
 const SAFE = {
   "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; frame-ancestors 'self'",

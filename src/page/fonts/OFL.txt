@@ -1,8 +1,12 @@
-Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+Crimson Pro (CrimsonPro-*.ttf)
+Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)
+
+Nothing You Could Do (NothingYouCouldDo-Regular.ttf)
+Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------
