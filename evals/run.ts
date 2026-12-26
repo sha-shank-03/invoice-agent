@@ -19,7 +19,7 @@ import { pdfText } from "../src/text.ts";
 const samples = fileURLToPath(new URL("../samples", import.meta.url));
 const json = (path: string) => JSON.parse(readFileSync(path, "utf8"));
 const files = readdirSync(join(samples, "bills")).sort();
-const truth = new Map<string, { about: string; expect: string[]; reading: Reading }>(files.map((f) => [f, json(join(samples, "truth", `${f}.json`))]));
+const truth = new Map<string, { about: string; expect: string[]; optional?: string[]; reading: Reading }>(files.map((f) => [f, json(join(samples, "truth", `${f}.json`))]));
 const live = process.argv.includes("--live");
 const readings = live ? fileURLToPath(new URL("../live-test", import.meta.url)) : join(samples, "readings");
 const recorded = (file: string, kind: "first" | "second") => { const path = join(readings, `${file}.${kind}.json`); return existsSync(path) ? json(path) : undefined; };
@@ -30,8 +30,8 @@ async function flags(from: (file: string) => { first: unknown; second?: unknown 
   for (const file of files) { const { first, second } = from(file); desk.addReading(file, first, "eval", second); }
   const result = desk.bills().map((bill) => {
     const found = [...new Set(bill.findings.filter((f) => f.level !== "note").map((f) => f.code))];
-    const expect = truth.get(bill.file)!.expect;
-    return { file: bill.file, missed: expect.filter((c) => !found.includes(c as never)), extra: found.filter((c) => !expect.includes(c)), clean: isClean(bill) };
+    const { expect, optional = [] } = truth.get(bill.file)!;
+    return { file: bill.file, missed: expect.filter((c) => !found.includes(c as never)), extra: found.filter((c) => !expect.includes(c) && !optional.includes(c)), clean: isClean(bill) };
   });
   desk.close();
   return result;

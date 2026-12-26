@@ -3,6 +3,9 @@
  "expect": [
   "duplicate"
  ],
+ "optional": [
+  "unclear"
+ ],
  "reading": {
   "document_type": "invoice",
   "invoices_in_file": 1,

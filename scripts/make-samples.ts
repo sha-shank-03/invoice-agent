@@ -76,7 +76,7 @@ for (const sample of SAMPLES) {
   if (sample.look.photo) await page.screenshot({ path, type: "jpeg", quality: 62 });
   else await page.pdf({ path, format: "A4", printBackground: true });
   await page.close();
-  writeFileSync(join(out, "truth", `${sample.file}.json`), `${JSON.stringify({ about: sample.about, expect: sample.expect, reading: sample.reading }, null, 1)}\n`);
+  writeFileSync(join(out, "truth", `${sample.file}.json`), `${JSON.stringify({ about: sample.about, expect: sample.expect, optional: sample.optional, reading: sample.reading }, null, 1)}\n`);
 }
 await browser.close();
 writeFileSync(join(out, "settings.json"), `${JSON.stringify(SETTINGS, null, 2)}\n`);

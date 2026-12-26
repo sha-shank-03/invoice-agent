@@ -88,8 +88,9 @@ When a bill shows signs of fraud, it tells you to phone the supplier and won't w
 
 - **Checks:** given correct readings, all 26 sample bills get exactly the right flags. `npm run eval` repeats this.
 - **Reading:** Claude read all 26 sample bills from start to finish through the Claude Code skill, without the answers. All 688 fields were right. An earlier run got 687 right and led to a clearer rule.
+- **Live Claude API:** on 26 December 2026, Claude Opus 5.6 read all 26 bills, and the three photos twice. All 770 fields were right. No problem was missed, but two bills got a needless "not sure" flag, so 24 of 26 were flagged exactly right. We then made that rule clearer and read those two again. One flag went away. The other points out the letter O in BW-2O31, which is useful, so the test now accepts it. The other 24 bills haven't been read again with the clearer rule. `npm run eval:live` repeats the test and costs money.
 - **Limits of that test:** the samples are clean, made-up bills, so expect a lower score on crumpled receipts, handwriting and very long bills. For PDFs, Claude could see the text inside the file as well as the page.
-- **Not yet tested:** reading through the live Claude API (tested only with a stand-in), and importing the files into a real Xero or QuickBooks account.
+- **Not yet tested:** importing the files into a real Xero or QuickBooks account.
 
 Start with a month of bills you have already paid, and compare.
 
