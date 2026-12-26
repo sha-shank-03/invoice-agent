@@ -83,7 +83,7 @@ When a bill shows signs of fraud, it tells you to phone the supplier and won't w
 
 This is the ready-made email for tomatoes billed above the agreed price:
 
-![An overcharged bill next to an email asking the supplier for a credit note or a corrected invoice](docs/supplier-email.png)
+![A bill for more than was ordered, next to an email asking the supplier to explain the difference or correct it](docs/supplier-email.png)
 
 ## Importing
 

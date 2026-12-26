@@ -21,7 +21,7 @@ async function open() {
 
 test("nothing is shown without the key", async () => {
   const { base, cookie, id } = await open();
-  for (const path of ["/", "/?key=wrong", "/app.js", "/api/bills", `/api/bills/${id}/file`]) assert.equal((await fetch(base + path, { redirect: "manual" })).status, 401, path);
+  for (const path of ["/", "/?key=wrong", "/app.js", "/theme.css", "/fonts/archivo-latin.woff2", "/api/bills", `/api/bills/${id}/file`]) assert.equal((await fetch(base + path, { redirect: "manual" })).status, 401, path);
   assert.match(cookie, /HttpOnly; SameSite=Strict/);
 });
 
@@ -52,4 +52,16 @@ test("bad requests get a plain answer", async () => {
   assert.equal((await post(`/api/bills/${id}/correct`, { reading: { total: 1 }, review_hash: "x", person: "Asha" })).status, 409);
   const ask = await (await post(`/api/bills/${id}/ask`, {})).json() as { error: string };
   assert.match(ask.error, /isn't set up/);
+});
+
+test("the page brings its own look, fonts included, and loads nothing from elsewhere", async () => {
+  const { base, headers } = await open();
+  const page = await fetch(`${base}/`, { headers });
+  assert.match(page.headers.get("content-security-policy")!, /default-src 'none';.*font-src 'self'/);
+  for (const [path, type] of [["/theme.css", "text/css"], ["/style.css", "text/css"], ["/kit.js", "text/javascript"], ["/app.js", "text/javascript"], ["/fonts/archivo-latin.woff2", "font/woff2"], ["/fonts/archivo-latin-ext.woff2", "font/woff2"]] as const) {
+    const file = await fetch(base + path, { headers });
+    assert.equal(file.status, 200, path);
+    assert.ok(file.headers.get("content-type")!.startsWith(type), path);
+    if (type !== "font/woff2") assert.doesNotMatch(await file.text(), /https?:\/\/(?!www\.w3\.org)/, path);
+  }
 });

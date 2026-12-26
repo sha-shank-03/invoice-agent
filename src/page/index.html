@@ -3,28 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f2ba3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1136" media="(prefers-color-scheme: dark)">
 <title>Bills to review</title>
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f2ba3'/%3E%3Cpath d='M9 6h10l5 5v15H9z' fill='%23fff'/%3E%3Cpath d='M12.5 17.5l3 3 5-6' fill='none' stroke='%231f2ba3' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/theme.css">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<a class="skip" href="#review">Skip to the open bill</a>
 <header class="top">
+  <button id="back" class="back">Back to all bills</button>
   <div class="headline">
-    <h1 id="headline">Loading bills</h1>
+    <h1 id="headline">Loading bills…</h1>
     <p id="risk"></p>
   </div>
   <div class="tools">
-    <label class="who">Your name <input id="person" autocomplete="name" maxlength="80"></label>
+    <label class="who">Your name <input id="person" name="name" autocomplete="name" maxlength="80"></label>
     <button id="approve-clean" class="yes" hidden></button>
-    <div class="export"><select id="format" aria-label="Accounting software"><option value="xero">Xero</option><option value="quickbooks">QuickBooks Online</option><option value="csv">Plain CSV</option></select><button id="export">Export approved</button></div>
+    <div class="export"><select id="format" name="format" aria-label="Accounting software"><option value="xero">Xero</option><option value="quickbooks">QuickBooks Online</option><option value="csv">Plain CSV</option></select><button id="export">Export approved</button></div>
   </div>
+  <div class="pile-row"><div id="pile" class="pile"></div><ul id="key" class="key" aria-label="Bills by state"></ul></div>
 </header>
-<p id="message" class="message" role="status" hidden></p>
 <main id="desk" class="desk">
-  <nav id="list" class="list" aria-label="Bills"></nav>
+  <nav class="list" id="list" aria-label="Bills">
+    <div class="find"><input id="find" type="search" name="find" autocomplete="off" spellcheck="false" aria-label="Find a bill" placeholder="Find a supplier or number…"></div>
+    <div id="items"></div>
+    <p class="keys"><kbd>J</kbd> next bill, <kbd>K</kbd> the one before</p>
+  </nav>
   <section id="paper" class="paper" aria-label="The bill"></section>
-  <section id="review" class="review" aria-label="Checks and decision"></section>
+  <section id="review" class="review" aria-label="Checks and decision" tabindex="-1"></section>
 </main>
+<div id="message" class="toast" role="status" hidden></div>
 <script type="module" src="/app.js"></script>
 </body>
 </html>
