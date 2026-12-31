@@ -15,7 +15,7 @@ Put your supplier bills in a folder and ask Claude to check them. It reads each 
 You need [Node.js](https://nodejs.org) 22.18 or newer. The demo needs no account and sends nothing anywhere.
 
 ```bash
-git clone https://github.com/sha-shank-03/invoice-agent.git
+git clone https://github.com/moonbyteai/invoice-agent.git
 cd invoice-agent
 npm install
 npm run demo
